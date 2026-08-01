@@ -1,0 +1,9 @@
+tensorflow
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+google-cloud-storage
+google-cloud-aiplatform
+kfp
