@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Data
+data/raw/*
+data/processed/*
+
+# Model artifacts
+models/
+*.pkl
+*.joblib
+
+# MLflow
+mlruns/
+
+# Google Cloud
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
