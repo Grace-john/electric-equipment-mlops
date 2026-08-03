@@ -1,0 +1,29 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test/cache files
+.pytest_cache/
+
+# Local logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker artifacts
+*.tar

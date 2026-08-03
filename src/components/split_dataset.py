@@ -2,8 +2,7 @@ from pathlib import Path
 import random
 import shutil
 
-
-RAW_DIR = Path("data/raw/electronic-component-dataset")
+RAW_DIR = Path("data/processed/clean")
 PROCESSED_DIR = Path("data/processed")
 
 TRAIN_RATIO = 0.70

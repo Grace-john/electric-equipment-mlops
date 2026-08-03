@@ -32,8 +32,9 @@ models/
 # MLflow
 mlruns/
 
-# Google Cloud
-*.json
+# Google Cloud credentials
+service-account*.json
+*-credentials.json
 
 # OS
 .DS_Store
